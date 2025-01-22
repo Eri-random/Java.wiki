@@ -67,17 +67,17 @@ Una referencia de un objeto es una variable que almacena la dirección de memori
 #### ¿Qué es un atributo de una clase?
 Un atributo es una variable que pertenece a una clase o instancia. Define las características de los objetos de esa clase.
 
-#### Modificadores de acceso:
+#### Modificadores de acceso
 1. public: Accesible desde cualquier lugar.
 2. private: Accesible solo dentro de la clase donde se declara.
 3. protected: Accesible dentro del mismo paquete y por clases heredadas.
 4. default (package-private): Accesible solo dentro del mismo paquete.
 
-#### Métodos y constructores:
+#### Métodos y constructores
 * Métodos: Definen el comportamiento de un objeto.
 * Constructores: Inicializan objetos. Tienen el mismo nombre que la clase y no tienen un tipo de retorno.
 
-#### Control de flujos:
+#### Control de flujos
 1. if-else: Ejecuta bloques de código según una condición.
 2. switch: Evalúa una expresión y ejecuta un caso.
 3. for: Ejecuta un bloque de código un número específico de veces.
@@ -102,7 +102,7 @@ También se puede entender la composición como una relación en la que, los obj
 #### ¿Qué es un tipo primitivo en Java?
 Es un tipo de dato básico no derivado de ninguna clase.
 
-#### Tipos primitivos en Java:
+#### Tipos primitivos en Java
 1. byte
 2. short
 3. int
@@ -127,7 +127,7 @@ Clases que envuelven tipos primitivos para tratarlos como objetos. Ejemplo: Inte
 * Estático: Pertenece a la clase, no a la instancia.
 * No estático: Pertenece a la instancia.
 
-#### Clase padre de todos los objetos:
+#### Clase padre de todos los objetos
 Object. Métodos sobrescribibles: toString(), equals(), hashCode().
 
 #### Interfaces en Java
