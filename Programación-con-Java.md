@@ -43,6 +43,8 @@ Las interfaces deben ser específicas para cada cliente, evitando obligar a impl
 #### Dependency Inversion Principle
 Las clases deben depender de abstracciones (interfaces) y no de implementaciones concretas.
 
+### Conceptos POO Y Java
+
 #### ¿Qué es una clase?
 Una clase es un modelo que define las propiedades (atributos) y comportamientos (métodos) que pueden tener los objetos de ese tipo.
 
@@ -138,6 +140,6 @@ Object. Métodos sobrescribibles: toString(), equals(), hashCode().
 * Representan funciones anónimas.
 * Requisitos: Interfaces funcionales (con un único método abstracto).
 
-#### Exceptions 
+### Exceptions 
 ![Checked-and-Unchecked-exceptions-in-java](https://github.com/user-attachments/assets/e2bb932c-2bdc-4cfb-9ef8-68d8c4c1af06)
 
