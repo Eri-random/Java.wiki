@@ -115,26 +115,26 @@ Es un tipo de dato básico no derivado de ninguna clase.
 #### Clases wrapper en Java
 Clases que envuelven tipos primitivos para tratarlos como objetos. Ejemplo: Integer, Double.
 
-#### Boxing y Autoboxing:
+#### Boxing y Autoboxing
 1. Boxing: Conversión de un primitivo a su wrapper.
 2. Autoboxing: Conversión automática realizada por el compilador.
 
-#### Características de la clase String:
+#### Características de la clase String
 * Métodos útiles como substring(), toUpperCase(), etc.
 * Sobrescribe equals() y hashCode().
 
-#### Método estático vs no estático:
+#### Método estático vs no estático
 * Estático: Pertenece a la clase, no a la instancia.
 * No estático: Pertenece a la instancia.
 
 #### Clase padre de todos los objetos:
 Object. Métodos sobrescribibles: toString(), equals(), hashCode().
 
-#### Interfaces en Java:
+#### Interfaces en Java
 * Definen un contrato sin implementación (aunque pueden tener métodos default y static).
 * Soportan herencia múltiple.
 
-#### Funciones lambda:
+#### Funciones lambda
 * Representan funciones anónimas.
 * Requisitos: Interfaces funcionales (con un único método abstracto).
 
